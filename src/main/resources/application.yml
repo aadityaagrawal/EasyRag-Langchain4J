@@ -1,0 +1,12 @@
+spring:
+    profiles:
+        active:
+            - local
+    application:
+        name: RAG
+
+langchain:
+    gemini:
+        apiKey: ${GEMINI_AI_KEY}
+        modelName: gemini-3.5-flash-lite
+
